@@ -1,0 +1,13 @@
+# Compiled Nim binaries (nim c main.nim -> main)
+day-*/main
+day-*/main_idiomatic
+*.exe
+
+# Nim build cache
+nimcache/
+
+# Puzzle inputs are personal and AoC asks that they not be published
+input.txt
+
+# Claude Code local settings
+.claude/settings.local.json
